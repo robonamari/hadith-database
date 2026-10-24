@@ -3,7 +3,7 @@ import random
 import requests  # pip install requests
 
 request = random.choice(
-    requests.get("https://hadith.robonamari.com/database.json").json()["texts"]
+    requests.get("https://hadith.robonamari.ir/database.json").json()["texts"]
 )
 
 print(request["text"])
